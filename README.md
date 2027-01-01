@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Sriram 👋
 
-<!--
-**PeliyaSriram/PeliyaSriram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Building for the web, one project at a time.**
 
-Here are some ideas to get you started:
+I work on web interfaces and applications using JavaScript and TypeScript.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Toolkit
+
+JavaScript · TypeScript · HTML · CSS
+
+### Here on GitHub
+
+Projects, experiments, and things I'm learning along the way.
