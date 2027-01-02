@@ -8,37 +8,28 @@ I'm a student at Sreenidhi Institute of Science and Technology, exploring AI, ma
 
 [LinkedIn](https://www.linkedin.com/in/sriram-jagdish-peliya-7763b6384/) · [GitHub](https://github.com/PeliyaSriram)
 
-## Toolkit
+## Languages
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python" alt="HTML, CSS, JavaScript, TypeScript and Python" height="42" />
 
-A few tools I use to build for the web:
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="42" height="42" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="42" height="42" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="42" height="42" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="42" height="42" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="42" height="42" />
-</p>
-
-HTML5 · CSS3 · JavaScript · TypeScript · Python
+## Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and VS Code" height="42" />
 
 ## Selected team projects
 
-A few ideas my teams and I have brought to life:
-
-<img src="https://raw.githubusercontent.com/charan27teja/Pehara/main/docs/pictures/desk-500-calls.jpg" alt="Pehara rescue desk prototype" width="500" />
+<img src="https://raw.githubusercontent.com/charan27teja/Pehara/main/docs/pictures/desk-500-calls.jpg" alt="Pehara rescue desk" width="500" />
 
 ### [Pehara](https://github.com/charan27teja/Pehara)
-A disaster-response prototype bringing SOS reports and a rescue desk together, built with my team.
-First prize at IEEE SNISTXTRM 2.0.
+A disaster-response prototype my team built together.<br>It brings SOS reports and a rescue desk into one place.<br>We won first prize at IEEE SNISTXTRM 2.0.
+
+<img src="https://raw.githubusercontent.com/PeliyaSriram/PeliyaSriram/main/jalkavach-demo.png" alt="JalKavach demo, with a selected map point" width="500" />
 
 ### [JalKavach](https://github.com/Zaraar21-cloud/JalKavach)
-A flood-response simulation that helps explore reports on a map. Our team won first prize at EPOCH ZERO.
+A flood-reporting and rescue coordination prototype.<br>It shows simulated reports and relief points on a map.<br>Our team won first prize at EPOCH ZERO.
 
 ### [USHNA](https://github.com/Zaraar21-cloud/USHNA)
-A Smart India Hackathon prototype exploring cooling-oil effects on a pump.
+A Smart India Hackathon prototype.<br>It explores how cooling oil affects a pump.<br>Built with my team as an engineering project.
 
 <img src="https://raw.githubusercontent.com/charan27teja/FindR/main/docs/desktop.webp" alt="FindR lost-and-found screen" width="500" />
 
 ### [FindR](https://github.com/charan27teja/FindR)
-A campus and event lost-and-found app, made to help people reconnect with their things.
+A campus and event lost-and-found app.<br>It helps people report lost and found items.<br>Built to help people reconnect with their things.
