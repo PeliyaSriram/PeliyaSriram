@@ -33,7 +33,9 @@ A flood-reporting and rescue coordination prototype. It shows simulated reports 
 ---
 
 ### [USHNA](https://github.com/zaraar21-cloud/USHNA)
-A Smart India Hackathon prototype. It explores how cooling oil affects a pump. Built with my team as an engineering project.
+A Smart India Hackathon prototype for heavy-oil production. It models cyclic steam stimulation, wellbore heat loss, and sucker-rod pumping. Built with my team as a physics-first digital twin using synthetic data.
+
+<img src="https://raw.githubusercontent.com/PeliyaSriram/PeliyaSriram/main/ushna-dashboard.png" alt="USHNA digital twin dashboard with synthetic data" width="100%" />
 
 
 ---
