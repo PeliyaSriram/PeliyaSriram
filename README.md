@@ -14,22 +14,22 @@ I'm a student at Sreenidhi Institute of Science and Technology, exploring AI, ma
 ## Tools
 <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and VS Code" height="42" />
 
-## Selected team projects
+## Projects
 
-<img src="https://raw.githubusercontent.com/charan27teja/Pehara/main/docs/pictures/desk-500-calls.jpg" alt="Pehara rescue desk" width="500" />
+<img src="https://raw.githubusercontent.com/charan27teja/Pehara/main/docs/pictures/desk-500-calls.jpg" alt="Pehara rescue desk" width="100%" />
 
 ### [Pehara](https://github.com/charan27teja/Pehara)
-A disaster-response prototype my team built together.<br>It brings SOS reports and a rescue desk into one place.<br>We won first prize at IEEE SNISTXTRM 2.0.
+A disaster-response prototype my team built together. It brings SOS reports and a rescue desk into one place. We won first prize at IEEE SNISTXTRM 2.0.
 
-<img src="https://raw.githubusercontent.com/PeliyaSriram/PeliyaSriram/main/jalkavach-demo.png" alt="JalKavach demo, with a selected map point" width="500" />
+<img src="https://raw.githubusercontent.com/PeliyaSriram/PeliyaSriram/main/jalkavach-demo.png" alt="JalKavach demo, with a selected map point" width="100%" />
 
-### [JalKavach](https://github.com/Zaraar21-cloud/JalKavach)
-A flood-reporting and rescue coordination prototype.<br>It shows simulated reports and relief points on a map.<br>Our team won first prize at EPOCH ZERO.
+### [JalKavach](https://github.com/zaraar21-cloud/JalKavach)
+A flood-reporting and rescue coordination prototype. It shows simulated reports and relief points on a map. Our team won first prize at EPOCH ZERO.
 
-### [USHNA](https://github.com/Zaraar21-cloud/USHNA)
-A Smart India Hackathon prototype.<br>It explores how cooling oil affects a pump.<br>Built with my team as an engineering project.
+### [USHNA](https://github.com/zaraar21-cloud/USHNA)
+A Smart India Hackathon prototype. It explores how cooling oil affects a pump. Built with my team as an engineering project.
 
-<img src="https://raw.githubusercontent.com/charan27teja/FindR/main/docs/desktop.webp" alt="FindR lost-and-found screen" width="500" />
+<img src="https://raw.githubusercontent.com/charan27teja/FindR/main/docs/desktop.webp" alt="FindR lost-and-found screen" width="100%" />
 
 ### [FindR](https://github.com/charan27teja/FindR)
-A campus and event lost-and-found app.<br>It helps people report lost and found items.<br>Built to help people reconnect with their things.
+A campus and event lost-and-found app. It helps people report lost and found items. Built to help people reconnect with their things.
