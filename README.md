@@ -4,26 +4,41 @@
 
 **CSE (AI/ML) student · Web development · 2x hackathon winner**
 
-I'm a student at Sreenidhi Institute of Science and Technology, interested in AI, machine learning and building web interfaces. I enjoy turning ideas into practical applications and learning with teams.
+I'm a student at Sreenidhi Institute of Science and Technology, exploring AI, machine learning and the web. I like turning ideas into things people can try, and learning with my teammates along the way.
 
 [LinkedIn](https://www.linkedin.com/in/sriram-jagdish-peliya-7763b6384/) · [GitHub](https://github.com/PeliyaSriram)
 
-### 🧰 Toolkit
+## Toolkit
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+A few tools I use to build for the web:
 
-### 🚀 Selected team projects
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="42" height="42" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="42" height="42" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="42" height="42" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="42" height="42" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="42" height="42" />
+</p>
 
-| Project | The idea |
-| :--- | :--- |
-| [Pehara](https://github.com/charan27teja/Pehara) | Disaster SOS and response prototype · **1st prize at IEEE SNISTXTRM 2.0** |
-| [JalKavach](https://github.com/Zaraar21-cloud/JalKavach) | Flood-response simulation · **1st prize at EPOCH ZERO** |
-| [USHNA](https://github.com/Zaraar21-cloud/USHNA) | Smart India Hackathon prototype exploring cooling-oil effects on a pump. |
-| [FindR](https://github.com/charan27teja/FindR) | Campus and event lost-and-found application. |
+HTML5 · CSS3 · JavaScript · TypeScript · Python
 
-### 🏆 Highlights
+## Selected team projects
 
-First prize at EPOCH Zero · First prize at an IEEE hackathon
+A few ideas my teams and I have brought to life:
 
----
-Building for the web, one project at a time.
+<img src="https://raw.githubusercontent.com/charan27teja/Pehara/main/docs/pictures/desk-500-calls.jpg" alt="Pehara rescue desk prototype" width="500" />
+
+### [Pehara](https://github.com/charan27teja/Pehara)
+A disaster-response prototype bringing SOS reports and a rescue desk together, built with my team.
+First prize at IEEE SNISTXTRM 2.0.
+
+### [JalKavach](https://github.com/Zaraar21-cloud/JalKavach)
+A flood-response simulation that helps explore reports on a map. Our team won first prize at EPOCH ZERO.
+
+### [USHNA](https://github.com/Zaraar21-cloud/USHNA)
+A Smart India Hackathon prototype exploring cooling-oil effects on a pump.
+
+<img src="https://raw.githubusercontent.com/charan27teja/FindR/main/docs/desktop.webp" alt="FindR lost-and-found screen" width="500" />
+
+### [FindR](https://github.com/charan27teja/FindR)
+A campus and event lost-and-found app, made to help people reconnect with their things.
