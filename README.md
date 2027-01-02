@@ -6,7 +6,7 @@
 
 I'm a student at Sreenidhi Institute of Science and Technology, exploring AI, machine learning and the web. I like turning ideas into things people can try, and learning with my teammates along the way.
 
-[LinkedIn](https://www.linkedin.com/in/sriram-jagdish-peliya-7763b6384/) · [GitHub](https://github.com/PeliyaSriram)
+[LinkedIn](https://www.linkedin.com/in/sriram-jagdish-peliya-7763b6384/) · [GitHub](https://github.com/PeliyaSriram) · [Email](mailto:peliyasriram3008@gmail.com)
 
 ## Languages
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,python" alt="HTML, CSS, JavaScript, TypeScript and Python" height="42" />
